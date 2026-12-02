@@ -72,10 +72,6 @@ Se harán cuatro preguntas, una de cada uno de los siguientes temas:
     - A.24 Matriz definida positiva
 
 ## Examen 4
-<code style="color: #ff0000;">Para el examen 4, se permite traer media hoja tamaño oficio, escrita por un solo lado, con el contenido que cada estudiante considere pertinente, incluidas teoría, fórmulas, demostraciones y código. La hoja debe ser de elaboración personal y estar escrita a mano. No se permite llevar hojas elaboradas en semestres anteriores, ni fotocopias, impresiones o reducciones.</code>
-
-NOTA: podrían aparecer preguntas del tipo ... "Escriba todo lo que sabe con respecto a ...".
-
 ### Parte 1
 Se harán dos preguntas. El tema a evaluar comprende:
 * Del `main_tensorial.pdf`:
@@ -98,6 +94,10 @@ Se harán dos preguntas. El tema a evaluar comprende:
 * Duración del examen: 1 hora.
 
 ### Parte 2
+<code style="color: #ff0000;">Para el examen 4 (parte 2) se permite traer media hoja tamaño oficio, escrita por un solo lado, con el contenido que cada estudiante considere pertinente, incluidas teoría, fórmulas, demostraciones y código. La hoja debe ser de elaboración personal y estar escrita a mano. No se permite llevar hojas elaboradas en semestres anteriores, ni fotocopias, impresiones o reducciones.</code>
+
+NOTA: podrían aparecer preguntas del tipo ... "Escriba todo lo que sabe con respecto a ...".
+
 Se harán dos preguntas. El tema a evaluar comprende:
 * Del `main_tensorial.pdf`:
     - Capítulo 3: secciones 3.8, 3.9, 3.11, 3.21
@@ -113,7 +113,7 @@ Se harán dos preguntas. El tema a evaluar comprende:
         - A.15 Change of variables in multiple integrals
         - A.16 Divergence theorem
     - Estudiar todo, incluso lo que no se explicó en clase.
-* Todos los códigos de PYTHON asociados.
+* En esta parte no se preguntará programación de computadores.
 * Duración del examen: 1 hora.
 
 
