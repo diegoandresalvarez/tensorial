@@ -100,12 +100,18 @@ Se harán dos preguntas. El tema a evaluar comprende:
 ### Parte 2
 Se harán dos preguntas. El tema a evaluar comprende:
 * Del `main_tensorial.pdf`:
-    - Capítulo 3: XXX
-    - Capítulo 5: XXX
+    - Capítulo 3: secciones 3.8, 3.9, 3.11, 3.21
+    - Capítulo 5: secciones 5.1, 5.2, 5.3, 5.4
     - Apéndices matemáticos:
-        - A.X XXX
-        - A.X XXX
-        - A.X XXX
+        - A.4 Projection of a vector over another vector
+        - A.5 Parametric curve
+        - A.6 Derivative of a parametric curve
+        - A.7 Jacobian matrix
+        - A.8  Inverse function theorem
+        - A.10 Chain rule
+        - A.14 Taylor series expansion
+        - A.15 Change of variables in multiple integrals
+        - A.16 Divergence theorem
     - Estudiar todo, incluso lo que no se explicó en clase.
 * Todos los códigos de PYTHON asociados.
 * Duración del examen: 1 hora.
