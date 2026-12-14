@@ -10,7 +10,7 @@ Ver tema de los exámenes en el archivo [examenes.md](examenes.md). Los exámene
 * **Examen 3:** Porcentaje: 25%. Jueves 12 de noviembre de 2026 (semana 12).
 * **Examen 4:** Porcentaje: 25%. 
   * Parte 1: Jueves 19 de noviembre de 2026 (semana 13).
-  * Parte 2: Jueves 10 de diciembre de 2026 (semana 16).
+  * Parte 2: Jueves 17 de diciembre de 2026 (semana 17) (hora: 8:00 a 9:00).
 
 En los exámenes siempre se preguntará: teoría, demostraciones, ejercicios numéricos y ejercicios de programación.
 
